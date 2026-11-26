@@ -12,6 +12,22 @@
 <meta property="og:url" content="https://flashanaaya18.github.io/velox-play-studio/vip.html" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="canonical" href="https://flashanaaya18.github.io/velox-play-studio/vip.html" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Velox Play VIP",
+  "description": "Membresía VIP de Velox Play: sin anuncios, acceso total a series, canales en vivo y soporte prioritario.",
+  "offers": {
+    "@type": "AggregateOffer",
+    "priceCurrency": "MXN",
+    "lowPrice": "49",
+    "highPrice": "449",
+    "offerCount": "4"
+  },
+  "url": "https://flashanaaya18.github.io/velox-play-studio/vip.html"
+}
+</script>
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Velox Play VIP" />
 <meta property="og:description" content="Sin anuncios, acceso total y máxima calidad." />
@@ -26,45 +42,367 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" />
-<link rel="stylesheet" href="css/styles.css" />
+<link rel="stylesheet" href="css/styles.css?v=9.0" />
+<style>
+.vip {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 24px 20px 60px;
+}
+.vip-hero {
+  text-align: center;
+  background: #333333;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 36px 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  margin-bottom: 28px;
+}
+.vip-pill {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: rgba(255, 184, 0, 0.15);
+  border: 1px solid #FFB800;
+  color: #FFB800;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+.vip-hero__title {
+  font-family: Arial, sans-serif;
+  font-size: clamp(24px, 3.5vw + 10px, 36px);
+  font-weight: bold;
+  line-height: 1.2;
+  margin: 16px auto 12px;
+  max-width: 720px;
+  color: #fff;
+}
+.vip-hero__text {
+  color: #ccc;
+  font-size: 15px;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto 24px;
+}
+.vip-hero__cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+.vip-hero__cta .btn--primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  color: #fff;
+  text-decoration: none;
+  background: linear-gradient(135deg, #E50914 0%, #B80710 100%);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 4px 16px rgba(229, 9, 20, 0.45);
+  transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
+}
+.vip-hero__cta .btn--primary:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+  box-shadow: 0 6px 22px rgba(229, 9, 20, 0.6);
+}
+.vip-hero__cta .btn--ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14.5px;
+  color: #ddd;
+  text-decoration: none;
+  background: #242428;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transition: background 0.2s, color 0.2s;
+}
+.vip-hero__cta .btn--ghost:hover {
+  background: #36363c;
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.25);
+}
+.vip-section {
+  margin-top: 36px;
+}
+.vip-h2 {
+  font-family: Arial, sans-serif;
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+  margin: 0 0 16px;
+}
+.vip-h2::before {
+  content: "» ";
+  color: #00B4D8;
+}
+.vip-benefits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+.vip-benefit {
+  background: #333333;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s, border-color 0.2s;
+}
+.vip-benefit:hover {
+  transform: translateY(-2px);
+  border-color: rgba(229, 9, 20, 0.4);
+}
+.vip-benefit h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #FFB800;
+}
+.vip-benefit p {
+  margin: 0;
+  color: #ccc;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+.vip-plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+.vip-plan {
+  background: #333333;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  transition: transform 0.22s, border-color 0.22s, box-shadow 0.22s;
+}
+.vip-plan:hover {
+  transform: translateY(-4px);
+  border-color: #E50914;
+  box-shadow: 0 8px 24px rgba(229, 9, 20, 0.35);
+}
+.vip-plan h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+}
+.vip-plan__price {
+  font-family: Arial, sans-serif;
+  font-size: 34px;
+  font-weight: 800;
+  color: #fff !important;
+  margin: 8px 0 !important;
+}
+.vip-plan__price span {
+  font-size: 14px;
+  font-weight: 700;
+  color: #FFB800;
+}
+.vip-plan p {
+  margin: 0 0 18px;
+  color: #bbb;
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+.vip-elegir {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: #242428;
+  color: #fff;
+  transition: all 0.2s;
+}
+.vip-elegir:hover {
+  background: #E50914;
+  border-color: #E50914;
+  box-shadow: 0 4px 14px rgba(229, 9, 20, 0.4);
+}
+.vip-plan--rec {
+  border: 2px solid #E50914 !important;
+  background: linear-gradient(180deg, #3d2226 0%, #333333 100%) !important;
+  box-shadow: 0 8px 28px rgba(229, 9, 20, 0.35);
+}
+.vip-plan__badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #E50914;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 4px 14px;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(229, 9, 20, 0.5);
+  white-space: nowrap;
+}
+.vip-plan--rec .vip-elegir {
+  background: linear-gradient(135deg, #E50914 0%, #B80710 100%) !important;
+  border-color: #E50914 !important;
+  box-shadow: 0 4px 14px rgba(229, 9, 20, 0.45);
+}
+.vip-plan--rec .vip-elegir:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+.vip-note {
+  color: #aaa;
+  font-size: 13px;
+  text-align: center;
+  margin-top: 14px;
+}
+.vip-table-wrap {
+  overflow-x: auto;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #333333;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+.vip-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.vip-table th, .vip-table td {
+  padding: 14px 18px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  color: #ccc;
+}
+.vip-table thead th {
+  background: #242428;
+  color: #fff;
+  font-weight: 700;
+}
+.vip-table tbody th {
+  color: #fff;
+  font-weight: 600;
+}
+.vip-table td:last-child {
+  color: #00B4D8;
+  font-weight: bold;
+}
+.vip-how {
+  background: #333333;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+.vip-steps {
+  color: #ccc;
+  padding-left: 22px;
+  line-height: 1.7;
+  font-size: 14.5px;
+  margin: 0 0 20px;
+}
+.vip-steps li {
+  margin-bottom: 8px;
+}
+.vip-steps code {
+  background: #242428;
+  color: #FFB800;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-weight: 700;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.vip-faq details {
+  background: #333333;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 14px 18px;
+  margin-bottom: 10px;
+  transition: background 0.2s;
+}
+.vip-faq details:hover {
+  background: #38383e;
+}
+.vip-faq summary {
+  cursor: pointer;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14.5px;
+}
+.vip-faq p {
+  color: #ccc;
+  margin: 10px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.vip-small {
+  color: #888;
+  font-size: 12px;
+  text-align: center;
+  margin-top: 36px;
+}
+</style>
 </head>
-<body>
+<body class="theme-juanita">
 
-<header class="topbar" id="topbar">
-  <div class="topbar__inner">
-    <a href="index.html" class="brand" aria-label="Velox Play inicio">
-      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
-        <defs>
-          <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#E50914"/>
-            <stop offset="1" stop-color="#FF6B2C"/>
-          </linearGradient>
-        </defs>
-        <rect width="32" height="32" rx="8" fill="url(#bg)"/>
-        <path d="M10 9 L22 16 L10 23 Z" fill="#fff"/>
-      </svg>
-      <span class="brand__name">Velox<span>Play</span></span>
-    </a>
-
-    <button class="nav-toggle" type="button" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
-      <span></span><span></span><span></span>
-    </button>
-
-    <nav class="nav" aria-label="Principal" id="nav">
-      <a href="index.html" class="nav__link">Inicio</a>
-      <a href="peliculas.html" class="nav__link">Películas</a>
-      <a href="series.html" class="nav__link">Series</a>
-      <a href="canales.html" class="nav__link">Canales</a>
-      <a href="app.html" class="nav__link">App</a>
-      <a href="vip.html" class="nav__link is-active" aria-current="page">VIP</a>
+<header class="topHeader" id="topbar">
+  <div class="topHeader__inner">
+    <nav class="NavBar" id="nav">
+      <ul class="main-menu">
+        <li>
+          <a href="index.html" class="nav-home" aria-label="Inicio">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="#E50914"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+          </a>
+        </li>
+        <li class="menu-item"><a href="peliculas.html">Películas</a></li>
+        <li class="menu-item"><a href="series.html">Series</a></li>
+        <li class="menu-item"><a href="canales.html">TV en Vivo</a></li>
+        <li class="menu-item"><a href="vip.html" style="color:#ff0000;">VIP</a></li>
+        <li class="menu-item"><a href="app.html">Descargar App</a></li>
+      </ul>
     </nav>
-    <form class="search" id="buscador" role="search">
-      <input id="q" type="search" placeholder="Buscar título, género o año…" aria-label="Buscar" autocomplete="off" aria-controls="buscador-resultados" aria-expanded="false" />
-      <button type="submit" aria-label="Buscar">
-        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 1 1-5.3 14l-3.2 3.2-1.4-1.4 3.2-3.2A8 8 0 0 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg>
-      </button>
-      <div id="buscador-resultados" class="buscador-resultados" role="listbox" aria-label="Resultados de búsqueda" hidden></div>
-    </form>
+
+    <div class="logo-center">
+      <a href="index.html" class="logo-juanita">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" width="30" height="30">
+          <defs>
+            <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#E50914"/>
+              <stop offset="1" stop-color="#FF6B2C"/>
+            </linearGradient>
+          </defs>
+          <rect width="32" height="32" rx="8" fill="url(#bg)"/>
+          <path d="M10 9 L22 16 L10 23 Z" fill="#fff"/>
+        </svg>
+        <span class="logo-main">Velox<strong>Play</strong></span>
+      </a>
+    </div>
+
+    <div class="searchContainer" id="searchContainer">
+      <form class="searchForm" id="buscador" role="search">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="#aaa"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        <input id="q" type="search" placeholder="Buscar películas o series..." autocomplete="off" aria-label="Buscar" />
+        <div id="buscador-resultados" class="buscador-resultados" hidden></div>
+      </form>
+    </div>
   </div>
 </header>
 

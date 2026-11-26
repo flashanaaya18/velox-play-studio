@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8" />
-<meta charset="UTF-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https: wss: blob:; frame-src https:; media-src 'self' https: blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <meta name="theme-color" content="#0a0a0a" />
@@ -23,36 +23,51 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" />
-<link rel="stylesheet" href="css/styles.css" />
-<link rel="stylesheet" href="css/detalles.css" />
+<link rel="stylesheet" href="css/styles.css?v=8.0" />
+<link rel="stylesheet" href="css/detalles.css?v=8.0" />
 </head>
-<body class="pg-detalles">
+<body class="pg-detalles theme-juanita">
 
-<header class="topbar" id="topbar">
-  <div class="topbar__inner">
-    <a href="index.html" class="brand" aria-label="Velox Play inicio">
-      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
-        <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E50914"/><stop offset="1" stop-color="#FF6B2C"/></linearGradient></defs>
-        <rect width="32" height="32" rx="8" fill="url(#bg)"/><path d="M10 9 L22 16 L10 23 Z" fill="#fff"/>
-      </svg>
-      <span class="brand__name">Velox<span>Play</span></span>
-    </a>
-    <button class="nav-toggle" type="button" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="nav" aria-label="Principal" id="nav">
-      <a href="index.html" class="nav__link">Inicio</a>
-      <a href="peliculas.html" class="nav__link">Películas</a>
-      <a href="series.html" class="nav__link">Series</a>
-      <a href="canales.html" class="nav__link">Canales</a>
-      <a href="app.html" class="nav__link">App</a>
-      <a href="vip.html" class="nav__link">VIP</a>
+<header class="topHeader" id="topbar">
+  <div class="topHeader__inner">
+    <nav class="NavBar" id="nav">
+      <ul class="main-menu">
+        <li>
+          <a href="index.html" class="nav-home" aria-label="Inicio">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="#E50914"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+          </a>
+        </li>
+        <li class="menu-item"><a href="peliculas.html">Películas</a></li>
+        <li class="menu-item"><a href="series.html">Series</a></li>
+        <li class="menu-item"><a href="canales.html">TV en Vivo</a></li>
+        <li class="menu-item"><a href="vip.html">VIP</a></li>
+        <li class="menu-item"><a href="app.html">Descargar App</a></li>
+      </ul>
     </nav>
-    <form class="search" id="buscador" role="search" action="#">
-      <label for="q" class="sr-only">Buscar películas y series</label>
-      <input id="q" type="search" name="q" placeholder="Buscar…" autocomplete="off" />
-      <div id="buscador-resultados" class="buscador-resultados" hidden></div>
-    </form>
+
+    <div class="logo-center">
+      <a href="index.html" class="logo-juanita">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" width="30" height="30">
+          <defs>
+            <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#E50914"/>
+              <stop offset="1" stop-color="#FF6B2C"/>
+            </linearGradient>
+          </defs>
+          <rect width="32" height="32" rx="8" fill="url(#bg)"/>
+          <path d="M10 9 L22 16 L10 23 Z" fill="#fff"/>
+        </svg>
+        <span class="logo-main">Velox<strong>Play</strong></span>
+      </a>
+    </div>
+
+    <div class="searchContainer" id="searchContainer">
+      <form class="searchForm" id="buscador" role="search">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="#aaa"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        <input id="q" type="search" placeholder="Buscar películas o series..." autocomplete="off" aria-label="Buscar" />
+        <div id="buscador-resultados" class="buscador-resultados" hidden></div>
+      </form>
+    </div>
   </div>
 </header>
 
@@ -121,6 +136,7 @@
   </div>
 </div>
 
+<script src="js/hls.min.js"></script>
 <script src="js/config.js"></script>
 <script src="js/ui.js"></script>
 <script src="js/buscador.js"></script>

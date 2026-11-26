@@ -44,18 +44,26 @@ function tarjeta(item, esSerie) {
   if (item.es_adulto) badges.push('<span class="badge badge--adulto">+18</span>');
   if (item.es_cam) badges.push('<span class="badge badge--cam">Cam</span>');
   if (item.episodio_nuevo || item.temporada_nueva) badges.push('<span class="badge badge--new">Nuevo</span>');
-  // Enlace real a la ficha (funciona sin JS y lo indexan los buscadores)
   const href = `detalles.html?id=${encodeURIComponent(item.id)}&tipo=${esSerie ? 'serie' : 'pelicula'}`;
+  const isTop = (item.calificacion && Number(item.calificacion) >= 7.0) || item.es_destacado;
+  const isCam = !!item.es_cam;
+
   return `
-    <a class="card" href="${href}" data-id="${esc(item.id)}" data-serie="${esSerie ? 'true' : 'false'}" aria-label="${esc(title)}${anio ? ' (' + esc(anio) + ')' : ''}">
-      <img class="card__poster" loading="lazy" decoding="async" width="300" height="450" src="${esc(poster)}" alt="Póster de ${esc(title)}" data-hide-on-error />
-      <div class="card__badges">${badges.join('')}</div>
-      <div class="card__fade"></div>
-      <div class="card__info">
-        <div class="card__title">${esc(title)}</div>
-        <div class="card__sub">${esc(anio)}</div>
-      </div>
-    </a>
+    <article class="card">
+      <a class="card-link" href="${href}" data-id="${esc(item.id)}" data-serie="${esSerie ? 'true' : 'false'}" aria-label="${esc(title)}${anio ? ' (' + esc(anio) + ')' : ''}">
+        <div class="card-img-wrap">
+          <img class="img-cover" loading="lazy" decoding="async" width="300" height="450" src="${esc(poster)}" alt="${esc(title)}" data-hide-on-error />
+          ${isTop ? '<span class="inTop">★ TOP</span>' : ''}
+          ${isCam ? '<span class="calidad">CAM</span>' : ''}
+          <div class="card-overlay">
+            <span class="btn-play-juanita">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="#fff"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+          </div>
+        </div>
+        <h2 class="card-title">${esc(title)}</h2>
+      </a>
+    </article>
   `;
 }
 

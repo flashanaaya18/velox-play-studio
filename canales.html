@@ -17,6 +17,19 @@
 <meta property="og:url" content="https://flashanaaya18.github.io/velox-play-studio/canales.html" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="canonical" href="https://flashanaaya18.github.io/velox-play-studio/canales.html" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BroadcastService",
+  "name": "Canales en Vivo — Velox Play",
+  "description": "Transmisiones de televisión en vivo y canales 24/7 en español en Velox Play.",
+  "url": "https://flashanaaya18.github.io/velox-play-studio/canales.html",
+  "broadcaster": {
+    "@type": "Organization",
+    "name": "Velox Play"
+  }
+}
+</script>
 <link rel="icon" type="image/png" href="assets/icons/nuevo.png" />
 <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
 <link rel="preconnect" href="https://iqebalrrvjmbtemlrigt.supabase.co" crossorigin />
@@ -28,66 +41,237 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" />
-<link rel="stylesheet" href="css/styles.css" />
+<link rel="stylesheet" href="css/styles.css?v=8.0" />
 <style>
-  .cat-header { max-width: 1400px; margin: 0 auto; padding: 24px 16px 8px; }
-  .cat-header h1 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(22px, 4vw, 32px); margin: 0 0 6px; }
-  .cat-header p { color: var(--text-dim); margin: 0 0 14px; }
-  .filtros { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
-  .chip { padding: 8px 14px; border-radius: 999px; font-size: 14px; font-weight: 500; color: var(--text-dim); background: var(--surface); border: 1px solid var(--border); cursor: pointer; }
-  .chip:hover { color: var(--text); border-color: var(--accent); }
-  .chip.is-active { background: var(--accent); color: #fff; border-color: var(--accent); }
-  .buscar-canal { width: 100%; max-width: 420px; padding: 10px 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font: inherit; }
-  .canales-grid { max-width: 1400px; margin: 0 auto; padding: 8px 16px 24px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(150px, 42vw), 1fr)); gap: 12px; }
-  .canal { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 14px 10px; border-radius: var(--radius-sm); background: var(--surface); border: 1px solid var(--border); color: var(--text); cursor: pointer; text-align: center; font: inherit; transition: border-color .15s, transform .15s; }
-  .canal:hover, .canal:focus-visible { border-color: var(--accent); transform: translateY(-2px); outline: none; }
-  .canal__logo { width: 100%; height: 70px; display: flex; align-items: center; justify-content: center; }
-  .canal__logo img { max-width: 100%; max-height: 70px; object-fit: contain; }
-  .canal__ph { font-size: 34px; }
-  .canal__nombre { font-weight: 600; font-size: 13.5px; line-height: 1.3; overflow-wrap: anywhere; }
-  .canal__cat { font-size: 11.5px; color: var(--text-fade); }
-  .cat-estado { max-width: 1400px; margin: 0 auto; padding: 0 16px 32px; color: var(--text-fade); font-size: 13px; text-align: center; }
-  .tv-player { position: fixed; inset: 0; z-index: 120; display: flex; align-items: center; justify-content: center; padding: 16px; }
-  .tv-player[hidden] { display: none; }
-  .tv-player__fondo { position: absolute; inset: 0; background: rgba(0,0,0,.88); }
-  .tv-player__caja { position: relative; width: 100%; max-width: 1000px; }
-  .tv-player__barra { display: flex; justify-content: space-between; align-items: center; gap: 10px; color: #fff; margin-bottom: 8px; }
-  .tv-player__barra h2 { margin: 0; font-size: 17px; font-family: 'Space Grotesk', sans-serif; }
-  .tv-player__cerrar { width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,.12); color: #fff; font-size: 22px; flex-shrink: 0; }
-  .tv-player video { width: 100%; aspect-ratio: 16/9; background: #000; border-radius: 12px; }
-  .tv-player__aviso { color: var(--text-dim); font-size: 13px; min-height: 18px; margin-top: 8px; text-align: center; }
-  @media (max-width: 480px) { .canales-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; } }
+.buscar-canal {
+  width: 100%;
+  max-width: 460px;
+  padding: 10px 18px;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(30, 30, 30, 0.85);
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+  margin-top: 12px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.buscar-canal:focus {
+  outline: none;
+  border-color: #E50914;
+  box-shadow: 0 0 12px rgba(229, 9, 20, 0.35);
+}
+.canales-grid {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 16px 20px 48px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 16px;
+}
+@media (max-width: 600px) {
+  .canales-grid {
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 10px;
+    padding: 12px 14px 40px;
+  }
+}
+.canal {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  padding: 16px 12px !important;
+  border-radius: 10px !important;
+  background: #333333 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #fff !important;
+  cursor: pointer !important;
+  text-align: center !important;
+  font: inherit !important;
+  transition: transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.22s, box-shadow 0.22s !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+}
+.canal:hover, .canal:focus-visible {
+  transform: translateY(-4px) !important;
+  border-color: #E50914 !important;
+  box-shadow: 0 8px 24px rgba(229, 9, 20, 0.35) !important;
+  outline: none !important;
+}
+.canal__logo {
+  width: 100%;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  background: rgba(0, 0, 0, 0.25);
+  border-radius: 6px;
+}
+.canal__logo img {
+  max-width: 100%;
+  max-height: 58px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+}
+.canal__ph {
+  font-size: 32px;
+  line-height: 1;
+}
+.canal__nombre {
+  font-weight: 700;
+  font-size: 13.5px;
+  line-height: 1.25;
+  color: #eeeeee;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.canal__cat {
+  font-size: 11px;
+  font-weight: 600;
+  color: #00B4D8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.cat-estado {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 20px 32px;
+  color: #aaa;
+  font-size: 14px;
+  text-align: center;
+}
+.tv-player {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 10000 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 16px !important;
+}
+.tv-player[hidden] {
+  display: none !important;
+}
+.tv-player__fondo {
+  position: absolute;
+  inset: 0;
+  background: rgba(10, 10, 10, 0.9);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+.tv-player__caja {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  background: #1f1f24;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+  z-index: 2;
+}
+.tv-player__barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  margin-bottom: 12px;
+}
+.tv-player__barra h2 {
+  margin: 0;
+  font-size: 18px;
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+  color: #fff;
+}
+.tv-player__barra h2::before {
+  content: "» ";
+  color: #00B4D8;
+}
+.tv-player__cerrar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 22px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+.tv-player__cerrar:hover {
+  background: #E50914;
+  border-color: #E50914;
+  transform: scale(1.1);
+}
+.tv-player video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border-radius: 8px;
+  display: block;
+}
+.tv-player__aviso {
+  color: #bbb;
+  font-size: 13.5px;
+  min-height: 20px;
+  margin: 10px 0 0;
+  text-align: center;
+}
 </style>
 </head>
-<body>
+<body class="theme-juanita">
 
-<header class="topbar" id="topbar">
-  <div class="topbar__inner">
-    <a href="index.html" class="brand" aria-label="Velox Play inicio">
-      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
-        <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E50914"/><stop offset="1" stop-color="#FF6B2C"/></linearGradient></defs>
-        <rect width="32" height="32" rx="8" fill="url(#bg)"/><path d="M10 9 L22 16 L10 23 Z" fill="#fff"/>
-      </svg>
-      <span class="brand__name">Velox<span>Play</span></span>
-    </a>
-    <button class="nav-toggle" type="button" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="nav" aria-label="Principal" id="nav">
-      <a href="index.html" class="nav__link">Inicio</a>
-      <a href="peliculas.html" class="nav__link">Películas</a>
-      <a href="series.html" class="nav__link">Series</a>
-      <a href="canales.html" class="nav__link is-active">Canales</a>
-      <a href="app.html" class="nav__link">App</a>
-      <a href="vip.html" class="nav__link">VIP</a>
+<header class="topHeader" id="topbar">
+  <div class="topHeader__inner">
+    <nav class="NavBar" id="nav">
+      <ul class="main-menu">
+        <li>
+          <a href="index.html" class="nav-home" aria-label="Inicio">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="#E50914"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+          </a>
+        </li>
+        <li class="menu-item"><a href="peliculas.html">Películas</a></li>
+        <li class="menu-item"><a href="series.html">Series</a></li>
+        <li class="menu-item"><a href="canales.html" style="color:#ff0000;">TV en Vivo</a></li>
+        <li class="menu-item"><a href="vip.html">VIP</a></li>
+        <li class="menu-item"><a href="app.html">Descargar App</a></li>
+      </ul>
     </nav>
-    <form class="search" id="buscador" role="search">
-      <input id="q" type="search" placeholder="Buscar título, género o año…" aria-label="Buscar" autocomplete="off" aria-controls="buscador-resultados" aria-expanded="false" />
-      <button type="submit" aria-label="Buscar">
-        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 1 1-5.3 14l-3.2 3.2-1.4-1.4 3.2-3.2A8 8 0 0 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg>
-      </button>
-      <div id="buscador-resultados" class="buscador-resultados" role="listbox" aria-label="Resultados de búsqueda" hidden></div>
-    </form>
+
+    <div class="logo-center">
+      <a href="index.html" class="logo-juanita">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" width="30" height="30">
+          <defs>
+            <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#E50914"/>
+              <stop offset="1" stop-color="#FF6B2C"/>
+            </linearGradient>
+          </defs>
+          <rect width="32" height="32" rx="8" fill="url(#bg)"/>
+          <path d="M10 9 L22 16 L10 23 Z" fill="#fff"/>
+        </svg>
+        <span class="logo-main">Velox<strong>Play</strong></span>
+      </a>
+    </div>
+
+    <div class="searchContainer" id="searchContainer">
+      <form class="searchForm" id="buscador" role="search">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="#aaa"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        <input id="q" type="search" placeholder="Buscar películas o series..." autocomplete="off" aria-label="Buscar" />
+        <div id="buscador-resultados" class="buscador-resultados" hidden></div>
+      </form>
+    </div>
   </div>
 </header>
 

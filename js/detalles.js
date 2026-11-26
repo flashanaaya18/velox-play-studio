@@ -110,6 +110,8 @@
 
   // ---- Reproductor y servidores ----
   let gate18 = null; // promesa del aviso +18
+  let currentHls = null;
+
   function confirmar18() {
     if (!item.es_adulto) return Promise.resolve(true);
     if (gate18) return gate18;
@@ -121,18 +123,87 @@
     return gate18;
   }
 
+  function destruirHls() {
+    if (currentHls) {
+      try { currentHls.destroy(); } catch (e) {}
+      currentHls = null;
+    }
+  }
+
   async function reproducir(srv, btn) {
     await confirmar18();
+    destruirHls();
     const url = safeUrl(srv && srv.url);
     const p = $('player');
     if (!url) { p.innerHTML = '<div class="player__vacio">Servidor no disponible</div>'; $('player-estado').textContent = 'Servidor no disponible'; return; }
-    const f = document.createElement('iframe');
-    f.src = url;
-    f.title = `Reproductor: ${item.titulo || ''}`;
-    f.allow = 'autoplay; fullscreen; picture-in-picture';
-    f.allowFullscreen = true;
-    f.referrerPolicy = 'no-referrer';
-    p.replaceChildren(f);
+
+    const esM3u8 = /\.m3u8($|\?)/i.test(url);
+    const esMp4 = /\.(mp4|webm|mkv)($|\?)/i.test(url);
+
+    if (esM3u8 || esMp4) {
+      // Reproductor de video nativo con Hls.js y soporte ultra fluido
+      const video = document.createElement('video');
+      video.className = 'player__video';
+      video.controls = true;
+      video.autoplay = true;
+      video.playsInline = true;
+      video.setAttribute('crossorigin', 'anonymous');
+      video.style.width = '100%';
+      video.style.height = '100%';
+      video.style.backgroundColor = '#000';
+      video.style.borderRadius = '12px';
+
+      if (esM3u8) {
+        if (window.Hls && window.Hls.isSupported()) {
+          const hls = new window.Hls({
+            enableWorker: true,
+            lowLatencyMode: true,
+            backBufferLength: 90
+          });
+          currentHls = hls;
+          hls.loadSource(url);
+          hls.attachMedia(video);
+          hls.on(window.Hls.Events.MANIFEST_PARSED, () => {
+            video.play().catch(() => {});
+          });
+          hls.on(window.Hls.Events.ERROR, (event, data) => {
+            if (data.fatal) {
+              switch (data.type) {
+                case window.Hls.ErrorTypes.NETWORK_ERROR:
+                  hls.startLoad();
+                  break;
+                case window.Hls.ErrorTypes.MEDIA_ERROR:
+                  hls.recoverMediaError();
+                  break;
+                default:
+                  destruirHls();
+                  break;
+              }
+            }
+          });
+        } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
+          video.src = url;
+          video.addEventListener('loadedmetadata', () => video.play().catch(() => {}));
+        } else {
+          p.innerHTML = '<div class="player__vacio">Tu navegador no soporta reproducción HLS directa.</div>';
+          return;
+        }
+      } else {
+        video.src = url;
+        video.play().catch(() => {});
+      }
+      p.replaceChildren(video);
+    } else {
+      // Reproductor embebido estándar (iframe seguro)
+      const f = document.createElement('iframe');
+      f.src = url;
+      f.title = `Reproductor: ${item.titulo || ''}`;
+      f.allow = 'autoplay; fullscreen; picture-in-picture';
+      f.allowFullscreen = true;
+      f.referrerPolicy = 'no-referrer';
+      p.replaceChildren(f);
+    }
+
     document.querySelectorAll('.srv-btn').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
     $('player-estado').textContent = `Reproduciendo en ${srv.servidor || 'servidor'} (${srv.idioma || '—'}${srv.calidad ? ', ' + srv.calidad : ''})`;
   }

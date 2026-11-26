@@ -51,10 +51,14 @@
     window.addEventListener('resize', function () { if (!esMovil()) cerrar(false); }, { passive: true });
   }
 
-  // Sustituye los antiguos onerror="this.style.visibility='hidden'" de los pósters.
+  // Sustituye pósteres rotos con el logo de VeloxPlay para que no queden huecos negros vacíos.
   document.addEventListener('error', function (e) {
     var el = e.target;
-    if (el && el.tagName === 'IMG' && el.hasAttribute('data-hide-on-error')) el.style.visibility = 'hidden';
+    if (el && el.tagName === 'IMG' && el.hasAttribute('data-hide-on-error')) {
+      el.removeAttribute('data-hide-on-error');
+      el.src = 'assets/icons/nuevo.png';
+      el.classList.add('img-fallback');
+    }
   }, true);
 
   // Espacios de anuncio: promoción propia (VIP / app). Para una red de anuncios web,
