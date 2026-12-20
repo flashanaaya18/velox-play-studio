@@ -4,47 +4,40 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>Velox Play Studio — Catálogo Oficial de Películas y Series</title>
+  <title>Velox Play Studio — Películas y Series en Vivo</title>
   <meta
     name="description"
-    content="Explora el catálogo oficial en vivo de Velox Play Studio: películas, series, temporadas, episodios y fichas actualizadas en tiempo real con Bootstrap 5 y motor de búsqueda Rust WebAssembly."
+    content="Explora el catálogo oficial en vivo de Velox Play Studio: películas, series, temporadas, episodios, servidores verificados e información oficial de TMDB con búsqueda en Rust WebAssembly."
   />
   <meta
     name="keywords"
-    content="Velox Play Studio, catálogo de películas, catálogo de series, estrenos, temporadas, episodios, guía de cine y series, Rust WebAssembly"
+    content="Velox Play Studio, catálogo de películas, catálogo de series, detalles TMDB, temporadas, episodios, Rust WebAssembly"
   />
   <meta name="author" content="Velox Play Studio" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="theme-color" content="#0A0E17" />
   <link rel="canonical" href="https://flashanaaya18.github.io/velox-play-studio/" />
 
-  <!-- Open Graph / Redes sociales -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Velox Play Studio" />
   <meta property="og:locale" content="es_MX" />
   <meta property="og:url" content="https://flashanaaya18.github.io/velox-play-studio/" />
-  <meta property="og:title" content="Velox Play Studio — Catálogo Oficial de Películas y Series" />
+  <meta property="og:title" content="Velox Play Studio — Películas y Series en Vivo" />
   <meta
     property="og:description"
-    content="Descubre películas y series actualizadas al instante con búsqueda ultrarrápida en Rust WebAssembly, filtros por género y guía completa de episodios."
+    content="Películas, series, fichas detalladas con información de TMDB, temporadas y búsqueda instantánea en Rust WebAssembly."
   />
   <meta property="og:image" content="https://flashanaaya18.github.io/velox-play-studio/assets/velox-logo.png" />
 
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Velox Play Studio — Catálogo de Películas y Series" />
-  <meta
-    name="twitter:description"
-    content="Explora estrenos, películas, series y temporadas actualizadas en tiempo real."
-  />
+  <meta name="twitter:title" content="Velox Play Studio — Películas y Series en Vivo" />
+  <meta name="twitter:description" content="Explora películas y series actualizadas en tiempo real." />
   <meta name="twitter:image" content="https://flashanaaya18.github.io/velox-play-studio/assets/velox-logo.png" />
 
-  <!-- Iconos y Manifiesto PWA -->
   <link rel="icon" type="image/png" href="./assets/velox-logo.png" />
   <link rel="apple-touch-icon" href="./assets/velox-logo.png" />
   <link rel="manifest" href="./manifest.webmanifest" />
 
-  <!-- Preconexión de imágenes y fuentes -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://image.tmdb.org" crossorigin />
@@ -53,8 +46,6 @@
     href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
-
-  <!-- Bootstrap 5.3 + Bootstrap Icons -->
   <link
     href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
     rel="stylesheet"
@@ -65,17 +56,14 @@
     href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
     rel="stylesheet"
   />
-
   <link rel="stylesheet" href="./css/styles.css" />
 
-  <!-- Datos estructurados JSON-LD para Google -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
       "name": "Velox Play Studio",
       "url": "https://flashanaaya18.github.io/velox-play-studio/",
-      "description": "Catálogo oficial en vivo de películas y series con guía de temporadas, episodios y búsqueda rápida en Rust WebAssembly.",
       "inLanguage": "es",
       "potentialAction": {
         "@type": "SearchAction",
@@ -85,21 +73,14 @@
     }
   </script>
 </head>
-<body>
+<body data-page="home">
   <a class="visually-hidden-focusable vx-skip-link" href="#catalogo">Ir al catálogo</a>
 
-  <!-- Barra de navegación -->
   <header class="vx-header sticky-top">
     <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
       <div class="container-xl">
         <a class="navbar-brand vx-brand d-flex align-items-center gap-2" href="./">
-          <img
-            src="./assets/velox-logo.png"
-            alt="Velox Play Studio"
-            class="vx-brand-logo"
-            width="38"
-            height="38"
-          />
+          <img src="./assets/velox-logo.png" alt="Velox Play Studio" class="vx-brand-logo" width="38" height="38" />
           <span>
             <strong class="vx-brand-title">Velox Play</strong>
             <small class="vx-brand-sub d-block">Studio Catalog</small>
@@ -119,18 +100,21 @@
         </button>
 
         <div class="collapse navbar-collapse" id="vxNavMenu">
-          <ul class="navbar-nav ms-lg-4 me-auto mb-2 mb-lg-0 gap-lg-1">
+          <ul class="navbar-nav ms-lg-4 me-auto mb-2 mb-lg-0 gap-1">
             <li class="nav-item">
-              <button type="button" class="nav-link vx-nav-link active" data-nav-tab="all">Inicio</button>
+              <a class="vx-nav-link active" href="./" aria-current="page">
+                <i class="bi bi-house-door-fill"></i>Inicio
+              </a>
             </li>
             <li class="nav-item">
-              <button type="button" class="nav-link vx-nav-link" data-nav-tab="movie">Películas</button>
+              <a class="vx-nav-link" href="./peliculas.html">
+                <i class="bi bi-film"></i>Películas
+              </a>
             </li>
             <li class="nav-item">
-              <button type="button" class="nav-link vx-nav-link" data-nav-tab="tv">Series</button>
-            </li>
-            <li class="nav-item">
-              <button type="button" class="nav-link vx-nav-link" data-nav-tab="top">Destacados</button>
+              <a class="vx-nav-link" href="./series.html">
+                <i class="bi bi-tv"></i>Series
+              </a>
             </li>
           </ul>
 
@@ -139,7 +123,7 @@
               <span class="vx-live-dot" aria-hidden="true"></span>
               <span>Sincronizando...</span>
             </span>
-            <span id="wasmStatusPill" class="vx-pill vx-pill-engine" title="Motor de búsqueda compilado en Rust">
+            <span id="wasmStatusPill" class="vx-pill vx-pill-engine">
               <i class="bi bi-cpu-fill"></i>
               <span>Rust WASM</span>
             </span>
@@ -150,7 +134,6 @@
   </header>
 
   <main>
-    <!-- Hero destacado en vivo -->
     <section class="vx-hero" aria-label="Título destacado y buscador">
       <div class="vx-hero-bg" id="heroBackdrop" aria-hidden="true"></div>
       <div class="vx-hero-scrim" aria-hidden="true"></div>
@@ -166,36 +149,31 @@
               </span>
             </div>
 
-            <h1 class="vx-hero-title mb-3" id="heroTitle">Catálogo Velox Play Studio</h1>
+            <h1 class="vx-hero-title mb-3" id="heroTitle">Velox Play Studio</h1>
             <p class="vx-hero-overview mb-4" id="heroOverview">
-              Conectando en vivo con el catálogo oficial de películas y series. Portadas optimizadas, filtros por género y búsqueda instantánea en Rust WebAssembly.
+              Catálogo en tiempo real de películas y series con portadas optimizadas, fichas detalladas de TMDB, servidores verificados y búsqueda ultrarrápida en Rust WebAssembly.
             </p>
 
-            <div class="d-flex flex-wrap align-items-center gap-3 mb-4">
-              <button type="button" class="btn vx-btn-primary" id="heroDetailBtn" disabled>
-                <i class="bi bi-info-circle-fill me-2"></i>Ver ficha completa
-              </button>
-              <a href="#catalogo" class="btn vx-btn-ghost">
-                Explorar todo el catálogo
+            <div class="d-flex flex-wrap align-items-center gap-2 gap-md-3 mb-4">
+              <a href="#catalogo" class="vx-btn-primary" id="heroDetailBtn">
+                <i class="bi bi-play-circle-fill"></i>Ver detalles y servidores
+              </a>
+              <a href="./peliculas.html" class="vx-btn-ghost">
+                <i class="bi bi-film"></i>Películas
+              </a>
+              <a href="./series.html" class="vx-btn-ghost">
+                <i class="bi bi-tv"></i>Series
               </a>
             </div>
           </div>
 
           <div class="col-lg-4 d-none d-lg-flex justify-content-lg-end">
             <figure class="vx-hero-poster mb-0">
-              <img
-                id="heroPosterImg"
-                src="./assets/velox-logo.png"
-                alt="Portada destacada"
-                width="224"
-                height="336"
-                loading="eager"
-              />
+              <img id="heroPosterImg" src="./assets/velox-logo.png" alt="Portada destacada" width="220" height="330" loading="eager" />
             </figure>
           </div>
         </div>
 
-        <!-- Buscador integrado -->
         <form id="searchForm" class="vx-search-bar mt-4" role="search" aria-label="Buscar películas y series">
           <div class="row g-2 align-items-center">
             <div class="col-12 col-md">
@@ -207,22 +185,17 @@
                   type="search"
                   id="searchInput"
                   class="form-control vx-input"
-                  placeholder="Busca películas, series, género o sinopsis al instante..."
+                  placeholder="Busca cualquier película, serie, género o sinopsis..."
                   autocomplete="off"
                   aria-label="Buscar título"
                 />
-                <button
-                  type="button"
-                  id="clearSearchBtn"
-                  class="btn vx-clear-btn d-none"
-                  aria-label="Limpiar búsqueda"
-                >
+                <button type="button" id="clearSearchBtn" class="btn vx-clear-btn d-none" aria-label="Limpiar búsqueda">
                   <i class="bi bi-x-lg"></i>
                 </button>
               </div>
             </div>
             <div class="col-6 col-md-auto">
-              <select id="typeSelect" class="form-select vx-select" aria-label="Filtrar por tipo">
+              <select id="typeSelect" class="form-select vx-select" aria-label="Tipo de contenido">
                 <option value="all" selected>Todo</option>
                 <option value="movie">Películas</option>
                 <option value="tv">Series</option>
@@ -230,8 +203,8 @@
               </select>
             </div>
             <div class="col-6 col-md-auto">
-              <button type="submit" class="btn vx-btn-primary w-100">
-                Buscar
+              <button type="submit" class="vx-btn-primary w-100">
+                <i class="bi bi-search"></i>Buscar
               </button>
             </div>
           </div>
@@ -239,24 +212,51 @@
       </div>
     </section>
 
-    <!-- Sección principal del catálogo -->
+    <!-- Destacados rápidos: Películas y Series en portada -->
+    <section id="homeShowcase" class="py-5 border-bottom border-secondary-subtle">
+      <div class="container-xl">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+          <div>
+            <h2 class="vx-section-title mb-0">Películas recientes</h2>
+            <p class="vx-section-sub mb-0">Últimos ingresos del catálogo en vivo</p>
+          </div>
+          <a href="./peliculas.html" class="vx-btn-outline-accent">
+            Ver todas las películas <i class="bi bi-chevron-right"></i>
+          </a>
+        </div>
+        <div id="homeMoviesRow" class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-6 g-3 mb-5"></div>
+
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+          <div>
+            <h2 class="vx-section-title mb-0">Series recientes</h2>
+            <p class="vx-section-sub mb-0">Temporadas y episodios actualizados</p>
+          </div>
+          <a href="./series.html" class="vx-btn-outline-accent">
+            Ver todas las series <i class="bi bi-chevron-right"></i>
+          </a>
+        </div>
+        <div id="homeSeriesRow" class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-6 g-3"></div>
+      </div>
+    </section>
+
+    <!-- Explorador completo -->
     <section id="catalogo" class="vx-catalog py-5" aria-labelledby="catalogHeading">
       <div class="container-xl">
         <div class="d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3 mb-4">
           <div>
-            <h2 id="catalogHeading" class="vx-section-title mb-1">Películas y series en vivo</h2>
+            <h2 id="catalogHeading" class="vx-section-title mb-1">Explorar todo el catálogo</h2>
             <p id="catalogSummary" class="vx-section-sub mb-0">Cargando títulos reales...</p>
           </div>
 
           <div class="d-flex flex-wrap align-items-center gap-2">
-            <div class="btn-group vx-tab-group" role="group" aria-label="Cambiar sección">
+            <div class="btn-group vx-tab-group" role="group" aria-label="Filtrar tipo">
               <button type="button" class="btn vx-tab-btn active" data-tab="all">Todo</button>
               <button type="button" class="btn vx-tab-btn" data-tab="movie">Películas</button>
               <button type="button" class="btn vx-tab-btn" data-tab="tv">Series</button>
               <button type="button" class="btn vx-tab-btn" data-tab="top">Top</button>
             </div>
 
-            <select id="sortSelect" class="form-select form-select-sm vx-select-sm" aria-label="Ordenar catálogo">
+            <select id="sortSelect" class="form-select form-select-sm vx-select-sm w-auto" aria-label="Ordenar catálogo">
               <option value="rust" selected>Ranking Rust WASM</option>
               <option value="recent">Más recientes</option>
               <option value="rating">Mejor valoradas</option>
@@ -264,144 +264,49 @@
               <option value="title">Orden A–Z</option>
             </select>
 
-            <button
-              type="button"
-              id="refreshCatalogBtn"
-              class="btn btn-sm vx-btn-ghost"
-              title="Actualizar catálogo en vivo"
-              aria-label="Actualizar catálogo"
-            >
+            <button type="button" id="refreshCatalogBtn" class="vx-btn-ghost py-2 px-3" title="Actualizar catálogo en vivo" aria-label="Actualizar catálogo">
               <i class="bi bi-arrow-clockwise"></i>
             </button>
           </div>
         </div>
 
-        <!-- Filtros dinámicos por género (llenados desde Supabase) -->
-        <div
-          id="genreFilterRow"
-          class="d-flex flex-wrap gap-2 mb-4"
-          role="group"
-          aria-label="Filtrar por género"
-        ></div>
-
-        <!-- Alertas de estado / error -->
+        <div id="genreFilterRow" class="vx-genre-scroll mb-4" role="group" aria-label="Filtrar por género"></div>
         <div id="catalogAlert" class="alert vx-alert d-none mb-4" role="status"></div>
+        <div id="catalogGrid" class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 row-cols-xl-6 g-3 g-md-4" aria-live="polite"></div>
 
-        <!-- Cuadrícula responsiva Bootstrap 5 -->
-        <div
-          id="catalogGrid"
-          class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 row-cols-xl-6 g-3 g-md-4"
-          aria-live="polite"
-        ></div>
-
-        <!-- Botón de paginación local (rendimiento óptimo en móvil) -->
         <div id="loadMoreWrap" class="text-center mt-5 d-none">
-          <button type="button" id="loadMoreBtn" class="btn vx-btn-ghost px-4">
-            Cargar más títulos
-          </button>
+          <button type="button" id="loadMoreBtn" class="vx-btn-ghost px-4">Cargar más títulos</button>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Pie de página -->
   <footer class="vx-footer py-4">
     <div class="container-xl">
       <div class="row g-3 align-items-center justify-content-between">
         <div class="col-md-7">
-          <p class="mb-1 vx-footer-brand">
-            <strong>Velox Play Studio</strong> — Catálogo en tiempo real
-          </p>
+          <p class="mb-1 vx-footer-brand"><strong>Velox Play Studio</strong> — Películas y Series en Tiempo Real</p>
           <p class="mb-0 vx-footer-note">
-            Metadatos e imágenes respaldados por TMDB. Este sitio no está certificado ni respaldado por TMDB. Conexión segura mediante pasarela Edge sin claves expuestas en el navegador.
+            Metadatos respaldados por TMDB y JustWatch. Este sitio no está certificado ni respaldado por TMDB. Conexión mediante pasarela Edge segura sin claves expuestas.
           </p>
         </div>
         <div class="col-md-5 text-md-end">
           <div class="d-inline-flex flex-wrap gap-3 vx-footer-links">
-            <a href="#catalogo">Catálogo</a>
+            <a href="./">Inicio</a>
+            <a href="./peliculas.html">Películas</a>
+            <a href="./series.html">Series</a>
             <a href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer">TMDB</a>
-            <a href="https://github.com/flashanaaya18/velox-play-studio" target="_blank" rel="noopener noreferrer">GitHub</a>
           </div>
         </div>
       </div>
     </div>
   </footer>
 
-  <!-- Modal Bootstrap 5: Ficha completa + temporadas y episodios -->
-  <div class="modal fade" id="itemDetailModal" tabindex="-1" aria-labelledby="detailTitle" aria-hidden="true">
-    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
-      <div class="modal-content vx-modal-content">
-        <div class="vx-detail-hero" id="detailHeroBg">
-          <div class="vx-detail-hero-scrim"></div>
-          <button
-            type="button"
-            class="btn-close btn-close-white vx-modal-close"
-            data-bs-dismiss="modal"
-            aria-label="Cerrar ficha"
-          ></button>
-        </div>
-
-        <div class="modal-body p-4 p-md-5 pt-0">
-          <div class="row g-4 vx-detail-grid">
-            <div class="col-md-4 col-lg-3">
-              <img
-                id="detailPoster"
-                class="vx-detail-poster w-100"
-                src="./assets/velox-logo.png"
-                alt="Portada"
-                width="300"
-                height="450"
-              />
-            </div>
-
-            <div class="col-md-8 col-lg-9 pt-md-4">
-              <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
-                <span id="detailType" class="vx-badge-muted">Película</span>
-                <span id="detailYear" class="vx-badge-muted">—</span>
-                <span id="detailRating" class="vx-badge-rating">
-                  <i class="bi bi-star-fill"></i> 0.0
-                </span>
-              </div>
-
-              <h3 id="detailTitle" class="vx-detail-title mb-2">Título</h3>
-              <div id="detailGenres" class="d-flex flex-wrap gap-2 mb-3"></div>
-              <p id="detailOverview" class="vx-detail-overview mb-4"></p>
-
-              <div class="d-flex flex-wrap gap-2 mb-4" id="detailActions">
-                <a
-                  id="detailTmdbLink"
-                  href="https://www.themoviedb.org/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn vx-btn-primary d-none"
-                >
-                  <i class="bi bi-box-arrow-up-right me-2"></i>Dónde ver oficialmente (TMDB / JustWatch)
-                </a>
-              </div>
-
-              <!-- Guía de temporadas y episodios para series -->
-              <div id="detailSeasonsWrap" class="vx-seasons-box p-3 p-md-4 d-none">
-                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
-                  <h4 class="h6 fw-bold mb-0">Temporadas y episodios</h4>
-                  <select id="seasonSelect" class="form-select form-select-sm vx-select-sm w-auto" aria-label="Seleccionar temporada"></select>
-                </div>
-                <div id="episodesList" class="vx-episodes-list"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Bootstrap 5.3 JS Bundle -->
   <script
     src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
     crossorigin="anonymous"
   ></script>
-
-  <!-- Motor Rust WASM + Cliente seguro de catálogo -->
   <script src="./js/wasm-engine.js"></script>
   <script src="./js/app.js"></script>
 </body>
