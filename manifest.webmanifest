@@ -1,19 +1,17 @@
 {
-  "name": "Velox Play — Descarga Oficial",
+  "name": "Velox Play Studio — Catálogo de Películas y Series",
   "short_name": "Velox Play",
-  "description": "Descarga oficial de Velox Play APK para Móvil, Tablet y Android TV.",
-  "start_url": "/velox-play-studio/",
-  "scope": "/velox-play-studio/",
-  "display": "browser",
-  "background_color": "#07090F",
-  "theme_color": "#07090F",
-  "lang": "es-MX",
+  "description": "Catálogo en vivo de películas y series con búsqueda instantánea en Rust WebAssembly.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0A0E17",
+  "theme_color": "#0A0E17",
+  "lang": "es",
   "icons": [
     {
-      "src": "assets/velox-logo.png",
-      "sizes": "256x256",
-      "type": "image/png",
-      "purpose": "any"
+      "src": "./assets/velox-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
     }
   ]
 }

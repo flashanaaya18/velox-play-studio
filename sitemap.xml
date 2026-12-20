@@ -1,18 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://flashanaaya18.github.io/velox-play-studio/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://flashanaaya18.github.io/velox-play-studio/assets/velox-logo.png</image:loc>
-      <image:title>Logo oficial de Velox Play</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://flashanaaya18.github.io/velox-play-studio/assets/velox-mascot.png</image:loc>
-      <image:title>Héroe Rayo — Mascota oficial de Velox Play</image:title>
-    </image:image>
   </url>
 </urlset>

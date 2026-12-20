@@ -1,571 +1,408 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-bs-theme="dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#07090F" />
-  <meta name="color-scheme" content="dark" />
-  <title>Velox Play — Descarga oficial APK para Android, Tablet y Android TV</title>
-  <meta name="description" content="Descarga Velox Play APK oficial para Android, Tablet y Android TV / Fire TV. Películas, series y TV en vivo 24/7 con motor nativo Kotlin y Rust, optimizado para Wi-Fi 2.4G, 5G y datos móviles." />
-  <meta name="keywords" content="Velox Play, Velox Play APK, Velox Play Android TV, descargar Velox Play, Velox Play VIP, app streaming Android TV, Fire TV, TV Box" />
-  <meta name="author" content="Velox Studio" />
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <meta name="googlebot" content="index, follow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
 
+  <title>Velox Play Studio — Catálogo Oficial de Películas y Series</title>
+  <meta
+    name="description"
+    content="Explora el catálogo oficial en vivo de Velox Play Studio: películas, series, temporadas, episodios y fichas actualizadas en tiempo real con Bootstrap 5 y motor de búsqueda Rust WebAssembly."
+  />
+  <meta
+    name="keywords"
+    content="Velox Play Studio, catálogo de películas, catálogo de series, estrenos, temporadas, episodios, guía de cine y series, Rust WebAssembly"
+  />
+  <meta name="author" content="Velox Play Studio" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#0A0E17" />
   <link rel="canonical" href="https://flashanaaya18.github.io/velox-play-studio/" />
-  <link rel="alternate" hreflang="es-MX" href="https://flashanaaya18.github.io/velox-play-studio/" />
-  <link rel="alternate" hreflang="es" href="https://flashanaaya18.github.io/velox-play-studio/" />
-  <link rel="alternate" hreflang="x-default" href="https://flashanaaya18.github.io/velox-play-studio/" />
-  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://flashanaaya18.github.io/velox-play-studio/sitemap.xml" />
-  <link rel="manifest" href="manifest.webmanifest" />
-  <link rel="icon" type="image/png" href="assets/velox-logo.png" />
-  <link rel="apple-touch-icon" href="assets/velox-logo.png" />
 
-  <!-- Open Graph / Redes Sociales -->
+  <!-- Open Graph / Redes sociales -->
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Velox Play" />
+  <meta property="og:site_name" content="Velox Play Studio" />
   <meta property="og:locale" content="es_MX" />
-  <meta property="og:title" content="Velox Play — Descarga oficial APK para Móvil, Tablet y Android TV" />
-  <meta property="og:description" content="Descarga directa de los APKs oficiales de Velox Play. Motor nativo Kotlin + Rust, subtítulos en Español Latino, planes VIP de 1 a 3 dispositivos y actualizaciones automáticas." />
-  <meta property="og:image" content="https://flashanaaya18.github.io/velox-play-studio/assets/velox-logo.png" />
-  <meta property="og:image:width" content="256" />
-  <meta property="og:image:height" content="256" />
-  <meta property="og:image:alt" content="Logo oficial de Velox Play" />
   <meta property="og:url" content="https://flashanaaya18.github.io/velox-play-studio/" />
+  <meta property="og:title" content="Velox Play Studio — Catálogo Oficial de Películas y Series" />
+  <meta
+    property="og:description"
+    content="Descubre películas y series actualizadas al instante con búsqueda ultrarrápida en Rust WebAssembly, filtros por género y guía completa de episodios."
+  />
+  <meta property="og:image" content="https://flashanaaya18.github.io/velox-play-studio/assets/velox-logo.png" />
 
-  <!-- Twitter / X Card -->
+  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Velox Play — Descarga oficial APK para Android y Android TV" />
-  <meta name="twitter:description" content="Películas, series y TV en vivo 24/7 en app nativa Kotlin + Rust. Descarga oficial para Móvil, Tablet y Android TV." />
+  <meta name="twitter:title" content="Velox Play Studio — Catálogo de Películas y Series" />
+  <meta
+    name="twitter:description"
+    content="Explora estrenos, películas, series y temporadas actualizadas en tiempo real."
+  />
   <meta name="twitter:image" content="https://flashanaaya18.github.io/velox-play-studio/assets/velox-logo.png" />
 
-  <!-- Datos estructurados JSON-LD para Google Rich Results -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://flashanaaya18.github.io/velox-play-studio/#organization",
-        "name": "Velox Studio",
-        "url": "https://flashanaaya18.github.io/velox-play-studio/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://flashanaaya18.github.io/velox-play-studio/assets/velox-logo.png",
-          "width": 256,
-          "height": 256
-        }
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://flashanaaya18.github.io/velox-play-studio/#website",
-        "url": "https://flashanaaya18.github.io/velox-play-studio/",
-        "name": "Velox Play",
-        "inLanguage": "es-MX",
-        "publisher": {
-          "@id": "https://flashanaaya18.github.io/velox-play-studio/#organization"
-        }
-      },
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://flashanaaya18.github.io/velox-play-studio/#app",
-        "name": "Velox Play",
-        "applicationCategory": "EntertainmentApplication",
-        "operatingSystem": "Android 6.0+, Android TV, Google TV, Amazon Fire TV",
-        "softwareVersion": "4.4",
-        "inLanguage": "es",
-        "url": "https://flashanaaya18.github.io/velox-play-studio/",
-        "downloadUrl": "https://github.com/flashanaaya18/servidor-de-velox-play-asi-/releases/download/v4.4-movil/VeloxPlay-Movil-4.4.apk",
-        "image": "https://flashanaaya18.github.io/velox-play-studio/assets/velox-mascot.png",
-        "publisher": {
-          "@id": "https://flashanaaya18.github.io/velox-play-studio/#organization"
-        },
-        "offers": {
-          "@type": "AggregateOffer",
-          "priceCurrency": "MXN",
-          "lowPrice": "0",
-          "highPrice": "1049",
-          "offerCount": "13"
-        }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://flashanaaya18.github.io/velox-play-studio/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Dónde descargar Velox Play oficial para celular, tablet y Android TV?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Puedes descargar los APKs oficiales directamente desde esta página en los botones de Móvil y Tablet o Android TV, siempre sincronizados con la última versión publicada en GitHub Releases."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Velox Play funciona en cualquier Smart TV?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Funciona de forma nativa en Android TV, Google TV, Amazon Fire TV y TV Box Android. En Smart TVs sin Android (Samsung Tizen, LG webOS, Roku o Vidaa) se requiere un TV Box o Fire TV Stick."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Cuál es la diferencia entre Modo Gratis y Acceso VIP?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "El Modo Gratis funciona en Móvil y Tablet Android con anuncios y sin guardar progreso ni Mi Lista. El Acceso VIP elimina todos los anuncios, guarda tu progreso en Continuar Viendo y Mi Lista, y permite usar tu cuenta también en Android TV."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Cuántos dispositivos puedo conectar con mi código VIP?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Puedes elegir planes para 1, 2 o 3 dispositivos simultáneos combinando Móvil, Tablet y Android TV, y gestionar o desvincular tus equipos desde Perfil."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Cómo se actualiza Velox Play cuando sale una nueva versión?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "La app detecta automáticamente las actualizaciones oficiales desde GitHub y también cuenta con el botón Buscar actualización en Perfil para descargar e instalar la nueva versión con un clic."
-            }
-          }
-        ]
-      }
-    ]
-  }
-  </script>
+  <!-- Iconos y Manifiesto PWA -->
+  <link rel="icon" type="image/png" href="./assets/velox-logo.png" />
+  <link rel="apple-touch-icon" href="./assets/velox-logo.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+
+  <!-- Preconexión de imágenes y fuentes -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://image.tmdb.org" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap 5.3 + Bootstrap Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+
+  <!-- Datos estructurados JSON-LD para Google -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Velox Play Studio",
+      "url": "https://flashanaaya18.github.io/velox-play-studio/",
+      "description": "Catálogo oficial en vivo de películas y series con guía de temporadas, episodios y búsqueda rápida en Rust WebAssembly.",
+      "inLanguage": "es",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://flashanaaya18.github.io/velox-play-studio/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+  </script>
 </head>
 <body>
+  <a class="visually-hidden-focusable vx-skip-link" href="#catalogo">Ir al catálogo</a>
 
-  <!-- Barra de navegación fija -->
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Velox Play inicio">
-        <img src="assets/velox-logo.png" alt="Logo Velox Play" class="brand-logo" width="38" height="38" />
-        <span class="brand-wordmark">Velox<span>Play</span></span>
-      </a>
+  <!-- Barra de navegación -->
+  <header class="vx-header sticky-top">
+    <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+      <div class="container-xl">
+        <a class="navbar-brand vx-brand d-flex align-items-center gap-2" href="./">
+          <img
+            src="./assets/velox-logo.png"
+            alt="Velox Play Studio"
+            class="vx-brand-logo"
+            width="38"
+            height="38"
+          />
+          <span>
+            <strong class="vx-brand-title">Velox Play</strong>
+            <small class="vx-brand-sub d-block">Studio Catalog</small>
+          </span>
+        </a>
 
-      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+        <button
+          class="navbar-toggler border-0 shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#vxNavMenu"
+          aria-controls="vxNavMenu"
+          aria-expanded="false"
+          aria-label="Abrir navegación"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
 
-      <nav class="site-nav" id="mainNav" aria-label="Navegación principal">
-        <a href="#descargas">Descargar APK</a>
-        <a href="#funciones">Qué incluye</a>
-        <a href="#como-funciona">Cómo funciona</a>
-        <a href="#precios">Planes VIP</a>
-        <a href="#contacto" class="nav-cta">Contacto</a>
-      </nav>
-    </div>
+        <div class="collapse navbar-collapse" id="vxNavMenu">
+          <ul class="navbar-nav ms-lg-4 me-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item">
+              <button type="button" class="nav-link vx-nav-link active" data-nav-tab="all">Inicio</button>
+            </li>
+            <li class="nav-item">
+              <button type="button" class="nav-link vx-nav-link" data-nav-tab="movie">Películas</button>
+            </li>
+            <li class="nav-item">
+              <button type="button" class="nav-link vx-nav-link" data-nav-tab="tv">Series</button>
+            </li>
+            <li class="nav-item">
+              <button type="button" class="nav-link vx-nav-link" data-nav-tab="top">Destacados</button>
+            </li>
+          </ul>
+
+          <div class="d-flex flex-wrap align-items-center gap-2 pt-2 pt-lg-0">
+            <span id="liveStatsPill" class="vx-pill vx-pill-neutral">
+              <span class="vx-live-dot" aria-hidden="true"></span>
+              <span>Sincronizando...</span>
+            </span>
+            <span id="wasmStatusPill" class="vx-pill vx-pill-engine" title="Motor de búsqueda compilado en Rust">
+              <i class="bi bi-cpu-fill"></i>
+              <span>Rust WASM</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </nav>
   </header>
 
   <main>
-    <!-- Hero principal con Héroe Rayo y descargas directas -->
-    <section class="hero" id="descargas">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="live-status" id="releaseStatus">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span id="releaseStatusText">Versión oficial v4.4 disponible para descarga directa</span>
-          </div>
+    <!-- Hero destacado en vivo -->
+    <section class="vx-hero" aria-label="Título destacado y buscador">
+      <div class="vx-hero-bg" id="heroBackdrop" aria-hidden="true"></div>
+      <div class="vx-hero-scrim" aria-hidden="true"></div>
 
-          <h1 class="hero-title">Tu cine en Android y Smart TV, construido para cargar al instante.</h1>
-          <p class="hero-lead">
-            Aplicación nativa hecha en <strong>Kotlin y Rust</strong>. Películas, series y TV en vivo 24/7 con
-            reproducción fluida en Wi-Fi 2.4G, 5G o datos móviles, subtítulos en Español Latino y
-            actualizaciones automáticas dentro de la app.
-          </p>
+      <div class="container-xl position-relative vx-hero-inner">
+        <div class="row align-items-end g-4">
+          <div class="col-lg-8">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+              <span class="vx-badge-accent" id="heroBadge">Estreno en catálogo</span>
+              <span class="vx-badge-muted" id="heroMeta">Cargando catálogo...</span>
+              <span class="vx-badge-rating d-none" id="heroRating">
+                <i class="bi bi-star-fill"></i> 0.0
+              </span>
+            </div>
 
-          <!-- Tarjetas directas de descarga APK -->
-          <div class="download-grid" role="region" aria-label="Descargas oficiales APK">
-            <article class="download-card download-card--primary">
-              <div class="download-card__head">
-                <div>
-                  <h2>Móvil y Tablet</h2>
-                  <p class="download-meta" id="metaMobile">Android 6 a 16+ · v4.4 · 4.8 MB</p>
-                </div>
-                <span class="platform-tag">Gratis y VIP</span>
-              </div>
-              <p class="download-desc">
-                Interfaz táctil vertical y horizontal, modo gratis inmediato o acceso VIP sin anuncios con progreso guardado.
-              </p>
-              <a
-                id="btnDownloadMobile"
-                class="btn btn-primary btn-full"
-                href="https://github.com/flashanaaya18/servidor-de-velox-play-asi-/releases/download/v4.4-movil/VeloxPlay-Movil-4.4.apk"
-                download
-              >
-                Descargar APK Móvil / Tablet
+            <h1 class="vx-hero-title mb-3" id="heroTitle">Catálogo Velox Play Studio</h1>
+            <p class="vx-hero-overview mb-4" id="heroOverview">
+              Conectando en vivo con el catálogo oficial de películas y series. Portadas optimizadas, filtros por género y búsqueda instantánea en Rust WebAssembly.
+            </p>
+
+            <div class="d-flex flex-wrap align-items-center gap-3 mb-4">
+              <button type="button" class="btn vx-btn-primary" id="heroDetailBtn" disabled>
+                <i class="bi bi-info-circle-fill me-2"></i>Ver ficha completa
+              </button>
+              <a href="#catalogo" class="btn vx-btn-ghost">
+                Explorar todo el catálogo
               </a>
-            </article>
-
-            <article class="download-card">
-              <div class="download-card__head">
-                <div>
-                  <h2>Android TV y TV Box</h2>
-                  <p class="download-meta" id="metaTv">Android TV / Google TV / Fire TV · v4.4 · 4.8 MB</p>
-                </div>
-                <span class="platform-tag platform-tag--gold">VIP sin anuncios</span>
-              </div>
-              <p class="download-desc">
-                Control remoto D-Pad completo, teclado en pantalla, cero anuncios y rendimiento optimizado incluso en TVs de 1 GB RAM.
-              </p>
-              <a
-                id="btnDownloadTv"
-                class="btn btn-outline btn-full"
-                href="https://github.com/flashanaaya18/servidor-de-velox-play-asi-/releases/download/v4.4-tv/VeloxPlay-TV-4.4.apk"
-                download
-              >
-                Descargar APK Android TV
-              </a>
-            </article>
-          </div>
-
-          <p class="compat-note">
-            <strong>Compatibilidad en televisores:</strong> funciona en Android TV, Google TV, Amazon Fire TV y TV Box Android.
-            Las Smart TVs sin Android (Samsung Tizen, LG webOS, Roku o Vidaa) requieren un TV Box o Fire TV Stick.
-          </p>
-        </div>
-
-        <!-- Personaje oficial Héroe Rayo -->
-        <div class="hero-stage" aria-hidden="false">
-          <div class="stage-glow" aria-hidden="true"></div>
-          <img
-            src="assets/velox-mascot.png"
-            alt="Héroe Rayo, mascota oficial de Velox Play"
-            class="hero-mascot"
-            width="375"
-            height="480"
-            fetchpriority="high"
-            decoding="async"
-          />
-          <div class="stage-caption">
-            <span class="stage-caption__name">Motor nativo Kotlin + Rust</span>
-            <span class="stage-caption__sub">Detección automática de Móvil, Tablet y TV</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Todo lo que incluye Velox Play -->
-    <section class="section" id="funciones">
-      <div class="container">
-        <div class="section-head">
-          <h2>Todo lo que tiene Velox Play</h2>
-          <p>Diseñada desde cero para abrir rápido, no trabarse al salir y adaptarse al tamaño de cualquier pantalla.</p>
-        </div>
-
-        <div class="features-layout">
-          <article class="feature-item feature-item--wide">
-            <h3>Reproductor nativo optimizado para 2.4G, 5G y datos móviles</h3>
-            <p>
-              Detecta en tiempo real si estás en Wi-Fi 5G, Wi-Fi 2.4G o datos 2G/3G/4G/5G. Ajusta el buffer,
-              elige espejos rápidos y versiones ligeras en Archive.org o HLS adaptativo, y reconecta automáticamente
-              en el segundo exacto si cambia tu señal.
-            </p>
-          </article>
-
-          <article class="feature-item">
-            <h3>Núcleo en Rust + Media3</h3>
-            <p>
-              Procesamiento nativo ultrarrápido para subtítulos, encabezados de video y canales en vivo 24/7 con consumo mínimo de memoria.
-            </p>
-          </article>
-
-          <article class="feature-item">
-            <h3>Subtítulos limpios en Español Latino</h3>
-            <p>
-              Búsqueda y sincronización sin cortar el video, sin fondo negro, en tamaño adaptable y opción para mantenerlos siempre activos.
-            </p>
-          </article>
-
-          <article class="feature-item">
-            <h3>Películas, Series y TV en Vivo 24/7</h3>
-            <p>
-              Catálogo ordenado con filtros por género, año e idioma, aviso claro en estrenos CAM, Continuar Viendo inteligente y Mi Lista en VIP.
-            </p>
-          </article>
-
-          <article class="feature-item">
-            <h3>Control de dispositivos y privacidad</h3>
-            <p>
-              Aviso de Seguridad y Privacidad antes de entrar, sin pedir correo ni ubicación. Gestiona y desvincula tus equipos (Móvil, Tablet o TV) desde Perfil.
-            </p>
-          </article>
-
-          <article class="feature-item">
-            <h3>Actualizaciones automáticas OTA</h3>
-            <p>
-              Cada nueva mejora llega directo dentro de la app desde GitHub con barra de descarga en vivo, separando actualizaciones de Móvil y de TV.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Cómo funciona (secuencia real de 3 pasos) -->
-    <section class="section section--tinted" id="como-funciona">
-      <div class="container">
-        <div class="section-head">
-          <h2>Cómo funciona</h2>
-          <p>En menos de dos minutos la tienes instalada y reproduciendo en tu celular, tablet o televisor.</p>
-        </div>
-
-        <ol class="steps-grid">
-          <li class="step-card">
-            <span class="step-num">01</span>
-            <h3>Descarga el APK oficial</h3>
-            <p>
-              Elige el botón de <strong>Móvil y Tablet</strong> o el de <strong>Android TV</strong> arriba. En tu TV también puedes
-              descargarlo desde la app <em>Downloader</em> pegando el enlace de esta página.
-            </p>
-          </li>
-
-          <li class="step-card">
-            <span class="step-num">02</span>
-            <h3>Instala y acepta Seguridad y Privacidad</h3>
-            <p>
-              Abre el archivo descargado (si Android lo solicita, activa <em>Permitir desde esta fuente</em>), entra a Velox Play
-              y acepta el aviso de Seguridad y Privacidad.
-            </p>
-          </li>
-
-          <li class="step-card">
-            <span class="step-num">03</span>
-            <h3>Entra Gratis o activa tu código VIP</h3>
-            <p>
-              En celular o tablet puedes entrar <strong>Gratis</strong> de inmediato con anuncios, o ingresar tu <strong>código VIP</strong>
-              para quitar anuncios, guardar progreso, usar Mi Lista y verlo también en tu Android TV.
-            </p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- Planes y Precios interactivos por dispositivos -->
-    <section class="section" id="precios">
-      <div class="container">
-        <div class="section-head section-head--row">
-          <div>
-            <h2>Planes y precios VIP</h2>
-            <p>Pago único por periodo en pesos mexicanos (MXN), sin cobros automáticos ni tarjetas guardadas.</p>
-          </div>
-
-          <div class="device-switcher" role="tablist" aria-label="Cantidad de dispositivos">
-            <button type="button" class="switcher-btn" role="tab" aria-selected="false" data-devices="1">1 Dispositivo</button>
-            <button type="button" class="switcher-btn is-active" role="tab" aria-selected="true" data-devices="2">2 Dispositivos</button>
-            <button type="button" class="switcher-btn" role="tab" aria-selected="false" data-devices="3">3 Dispositivos</button>
-          </div>
-        </div>
-
-        <p class="devices-hint" id="devicesHint">
-          Plan para <strong>2 dispositivos simultáneos</strong>: combínalos como quieras entre Móvil, Tablet y Android TV.
-        </p>
-
-        <div class="plans-grid" id="plansGrid">
-          <!-- Renderizado dinámicamente por js/main.js con fallback limpio -->
-          <article class="plan-card">
-            <div class="plan-head">
-              <h3>Mensual</h3>
-              <span class="plan-period">30 días</span>
-            </div>
-            <p class="plan-price" data-price="mensual">$89 <span>MXN</span></p>
-            <p class="plan-sub" data-sub="mensual">Sin renovación automática</p>
-            <button type="button" class="btn btn-outline btn-full plan-cta" data-period="mensual">Solicitar por WhatsApp</button>
-          </article>
-
-          <article class="plan-card plan-card--featured">
-            <span class="plan-badge">Más elegido</span>
-            <div class="plan-head">
-              <h3>Trimestral</h3>
-              <span class="plan-period">90 días</span>
-            </div>
-            <p class="plan-price" data-price="trimestral">$239 <span>MXN</span></p>
-            <p class="plan-sub" data-sub="trimestral">$80 al mes · Ahorras $28 MXN</p>
-            <button type="button" class="btn btn-primary btn-full plan-cta" data-period="trimestral">Solicitar por WhatsApp</button>
-          </article>
-
-          <article class="plan-card">
-            <div class="plan-head">
-              <h3>Semestral</h3>
-              <span class="plan-period">180 días</span>
-            </div>
-            <p class="plan-price" data-price="semestral">$449 <span>MXN</span></p>
-            <p class="plan-sub" data-sub="semestral">$75 al mes · Ahorras $85 MXN</p>
-            <button type="button" class="btn btn-outline btn-full plan-cta" data-period="semestral">Solicitar por WhatsApp</button>
-          </article>
-
-          <article class="plan-card">
-            <div class="plan-head">
-              <h3>Anual</h3>
-              <span class="plan-period">365 días</span>
-            </div>
-            <p class="plan-price" data-price="anual">$799 <span>MXN</span></p>
-            <p class="plan-sub" data-sub="anual">$67 al mes · Ahorras $269 MXN</p>
-            <button type="button" class="btn btn-outline btn-full plan-cta" data-period="anual">Solicitar por WhatsApp</button>
-          </article>
-        </div>
-
-        <!-- Comparativa Gratis vs VIP -->
-        <div class="compare-wrap">
-          <table class="compare-table">
-            <thead>
-              <tr>
-                <th scope="col">Qué incluye cada modo</th>
-                <th scope="col">Modo Gratis ($0)</th>
-                <th scope="col">Acceso VIP</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">Dispositivos compatibles</th>
-                <td>Móvil y Tablet Android</td>
-                <td>Móvil, Tablet y Android TV (1, 2 o 3 equipos)</td>
-              </tr>
-              <tr>
-                <th scope="row">Anuncios</th>
-                <td>Con anuncios</td>
-                <td>Sin ningún anuncio</td>
-              </tr>
-              <tr>
-                <th scope="row">Continuar Viendo y Mi Lista</th>
-                <td>No guarda progreso</td>
-                <td>Sincronizado automáticamente</td>
-              </tr>
-              <tr>
-                <th scope="row">Películas, Series y TV en Vivo 24/7</th>
-                <td>Incluido</td>
-                <td>Incluido en máxima calidad</td>
-              </tr>
-              <tr>
-                <th scope="row">Gestión de dispositivos y soporte directo</th>
-                <td>Básico</td>
-                <td>Desvinculación desde Perfil y soporte prioritario</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- Preguntas frecuentes (sincronizadas con JSON-LD FAQPage para Google) -->
-    <section class="section" id="preguntas">
-      <div class="container">
-        <div class="section-head">
-          <h2>Preguntas frecuentes</h2>
-          <p>Respuestas rápidas sobre instalación, compatibilidad en televisores, planes VIP y actualizaciones.</p>
-        </div>
-
-        <div class="faq-list">
-          <details class="faq-item" open>
-            <summary>¿Dónde descargar Velox Play oficial para celular, tablet y Android TV?</summary>
-            <p>Puedes descargar los APKs oficiales directamente desde esta página en los botones de Móvil y Tablet o Android TV, siempre sincronizados con la última versión publicada en GitHub Releases.</p>
-          </details>
-          <details class="faq-item">
-            <summary>¿Velox Play funciona en cualquier Smart TV?</summary>
-            <p>Funciona de forma nativa en Android TV, Google TV, Amazon Fire TV y TV Box Android. En Smart TVs sin Android (Samsung Tizen, LG webOS, Roku o Vidaa) se requiere un TV Box o Fire TV Stick.</p>
-          </details>
-          <details class="faq-item">
-            <summary>¿Cuál es la diferencia entre Modo Gratis y Acceso VIP?</summary>
-            <p>El Modo Gratis funciona en Móvil y Tablet Android con anuncios y sin guardar progreso ni Mi Lista. El Acceso VIP elimina todos los anuncios, guarda tu progreso en Continuar Viendo y Mi Lista, y permite usar tu cuenta también en Android TV.</p>
-          </details>
-          <details class="faq-item">
-            <summary>¿Cuántos dispositivos puedo conectar con mi código VIP?</summary>
-            <p>Puedes elegir planes para 1, 2 o 3 dispositivos simultáneos combinando Móvil, Tablet y Android TV, y gestionar o desvincular tus equipos desde Perfil.</p>
-          </details>
-          <details class="faq-item">
-            <summary>¿Cómo se actualiza Velox Play cuando sale una nueva versión?</summary>
-            <p>La app detecta automáticamente las actualizaciones oficiales desde GitHub y también cuenta con el botón Buscar actualización en Perfil para descargar e instalar la nueva versión con un clic.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contacto por QR y WhatsApp (sin mostrar número en texto) -->
-    <section class="section section--tinted" id="contacto">
-      <div class="container">
-        <div class="contact-card">
-          <div class="contact-copy">
-            <h2>Contacto y activación VIP</h2>
-            <p>
-              ¿Quieres activar tu código VIP, elegir un plan para 1, 2 o 3 dispositivos, o necesitas ayuda para instalar
-              en tu Android TV o TV Box? Escríbeme directo por WhatsApp o escanea el código QR desde tu celular.
-            </p>
-            <ul class="contact-list">
-              <li>Activación inmediata de tu código VIP al confirmar pago.</li>
-              <li>Atención directa para reportes de enlaces, películas o instalación en TV.</li>
-              <li>Sin contratos ni cargos recurrentes a tu tarjeta.</li>
-            </ul>
-            <div class="contact-actions">
-              <button type="button" class="btn btn-primary" id="btnWhatsappDirect">Abrir WhatsApp</button>
-              <button type="button" class="btn btn-outline" id="btnPrivacyFooter">Seguridad y Privacidad</button>
             </div>
           </div>
 
-          <div class="qr-panel">
-            <div class="qr-frame">
+          <div class="col-lg-4 d-none d-lg-flex justify-content-lg-end">
+            <figure class="vx-hero-poster mb-0">
               <img
-                src="assets/whatsapp-qr.png"
-                alt="Código QR para contactar por WhatsApp con Velox Play"
-                width="210"
-                height="210"
-                loading="lazy"
+                id="heroPosterImg"
+                src="./assets/velox-logo.png"
+                alt="Portada destacada"
+                width="224"
+                height="336"
+                loading="eager"
               />
-            </div>
-            <p class="qr-caption">Escanea con la cámara de tu celular para abrir WhatsApp</p>
+            </figure>
           </div>
+        </div>
+
+        <!-- Buscador integrado -->
+        <form id="searchForm" class="vx-search-bar mt-4" role="search" aria-label="Buscar películas y series">
+          <div class="row g-2 align-items-center">
+            <div class="col-12 col-md">
+              <div class="input-group">
+                <span class="input-group-text vx-search-addon" aria-hidden="true">
+                  <i class="bi bi-search"></i>
+                </span>
+                <input
+                  type="search"
+                  id="searchInput"
+                  class="form-control vx-input"
+                  placeholder="Busca películas, series, género o sinopsis al instante..."
+                  autocomplete="off"
+                  aria-label="Buscar título"
+                />
+                <button
+                  type="button"
+                  id="clearSearchBtn"
+                  class="btn vx-clear-btn d-none"
+                  aria-label="Limpiar búsqueda"
+                >
+                  <i class="bi bi-x-lg"></i>
+                </button>
+              </div>
+            </div>
+            <div class="col-6 col-md-auto">
+              <select id="typeSelect" class="form-select vx-select" aria-label="Filtrar por tipo">
+                <option value="all" selected>Todo</option>
+                <option value="movie">Películas</option>
+                <option value="tv">Series</option>
+                <option value="top">Destacados</option>
+              </select>
+            </div>
+            <div class="col-6 col-md-auto">
+              <button type="submit" class="btn vx-btn-primary w-100">
+                Buscar
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Sección principal del catálogo -->
+    <section id="catalogo" class="vx-catalog py-5" aria-labelledby="catalogHeading">
+      <div class="container-xl">
+        <div class="d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3 mb-4">
+          <div>
+            <h2 id="catalogHeading" class="vx-section-title mb-1">Películas y series en vivo</h2>
+            <p id="catalogSummary" class="vx-section-sub mb-0">Cargando títulos reales...</p>
+          </div>
+
+          <div class="d-flex flex-wrap align-items-center gap-2">
+            <div class="btn-group vx-tab-group" role="group" aria-label="Cambiar sección">
+              <button type="button" class="btn vx-tab-btn active" data-tab="all">Todo</button>
+              <button type="button" class="btn vx-tab-btn" data-tab="movie">Películas</button>
+              <button type="button" class="btn vx-tab-btn" data-tab="tv">Series</button>
+              <button type="button" class="btn vx-tab-btn" data-tab="top">Top</button>
+            </div>
+
+            <select id="sortSelect" class="form-select form-select-sm vx-select-sm" aria-label="Ordenar catálogo">
+              <option value="rust" selected>Ranking Rust WASM</option>
+              <option value="recent">Más recientes</option>
+              <option value="rating">Mejor valoradas</option>
+              <option value="year">Año más nuevo</option>
+              <option value="title">Orden A–Z</option>
+            </select>
+
+            <button
+              type="button"
+              id="refreshCatalogBtn"
+              class="btn btn-sm vx-btn-ghost"
+              title="Actualizar catálogo en vivo"
+              aria-label="Actualizar catálogo"
+            >
+              <i class="bi bi-arrow-clockwise"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Filtros dinámicos por género (llenados desde Supabase) -->
+        <div
+          id="genreFilterRow"
+          class="d-flex flex-wrap gap-2 mb-4"
+          role="group"
+          aria-label="Filtrar por género"
+        ></div>
+
+        <!-- Alertas de estado / error -->
+        <div id="catalogAlert" class="alert vx-alert d-none mb-4" role="status"></div>
+
+        <!-- Cuadrícula responsiva Bootstrap 5 -->
+        <div
+          id="catalogGrid"
+          class="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 row-cols-xl-6 g-3 g-md-4"
+          aria-live="polite"
+        ></div>
+
+        <!-- Botón de paginación local (rendimiento óptimo en móvil) -->
+        <div id="loadMoreWrap" class="text-center mt-5 d-none">
+          <button type="button" id="loadMoreBtn" class="btn vx-btn-ghost px-4">
+            Cargar más títulos
+          </button>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="assets/velox-logo.png" alt="Velox Play" width="28" height="28" />
-        <div>
-          <strong>Velox Play</strong>
-          <p>© <span id="currentYear">2026</span> Velox Studio. Todos los derechos reservados.</p>
+  <!-- Pie de página -->
+  <footer class="vx-footer py-4">
+    <div class="container-xl">
+      <div class="row g-3 align-items-center justify-content-between">
+        <div class="col-md-7">
+          <p class="mb-1 vx-footer-brand">
+            <strong>Velox Play Studio</strong> — Catálogo en tiempo real
+          </p>
+          <p class="mb-0 vx-footer-note">
+            Metadatos e imágenes respaldados por TMDB. Este sitio no está certificado ni respaldado por TMDB. Conexión segura mediante pasarela Edge sin claves expuestas en el navegador.
+          </p>
         </div>
-      </div>
-
-      <div class="footer-links">
-        <a href="#descargas">Descargar APK</a>
-        <a href="#como-funciona">Cómo funciona</a>
-        <a href="#precios">Planes</a>
-        <a href="#contacto">Contacto</a>
+        <div class="col-md-5 text-md-end">
+          <div class="d-inline-flex flex-wrap gap-3 vx-footer-links">
+            <a href="#catalogo">Catálogo</a>
+            <a href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer">TMDB</a>
+            <a href="https://github.com/flashanaaya18/velox-play-studio" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
       </div>
     </div>
   </footer>
 
-  <!-- Modal limpio de Seguridad y Privacidad -->
-  <div class="modal-backdrop" id="privacyModal" hidden>
-    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
-      <div class="modal-head">
-        <h3 id="privacyTitle">Seguridad y Privacidad</h3>
-        <button type="button" class="modal-close" id="btnClosePrivacy" aria-label="Cerrar">×</button>
-      </div>
-      <div class="modal-body">
-        <p><strong>1. Sin datos personales innecesarios.</strong> Velox Play no solicita correo electrónico, ubicación GPS ni acceso a tus archivos o contactos.</p>
-        <p><strong>2. Modo Gratis y Modo VIP.</strong> En Modo Gratis no se guarda historial ni favoritos en servidores. En Modo VIP tu código solo se utiliza para validar acceso, pantallas permitidas y sincronizar Continuar Viendo y Mi Lista.</p>
-        <p><strong>3. Conexiones cifradas HTTPS.</strong> Todas las consultas y descargas de actualizaciones oficiales se realizan mediante HTTPS verificado desde GitHub Releases.</p>
-        <p><strong>4. Control total.</strong> Puedes desvincular equipos o cerrar sesión en cualquier momento desde Perfil dentro de la app.</p>
-      </div>
-      <div class="modal-foot">
-        <button type="button" class="btn btn-primary" id="btnAcceptPrivacy">Entendido</button>
+  <!-- Modal Bootstrap 5: Ficha completa + temporadas y episodios -->
+  <div class="modal fade" id="itemDetailModal" tabindex="-1" aria-labelledby="detailTitle" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content vx-modal-content">
+        <div class="vx-detail-hero" id="detailHeroBg">
+          <div class="vx-detail-hero-scrim"></div>
+          <button
+            type="button"
+            class="btn-close btn-close-white vx-modal-close"
+            data-bs-dismiss="modal"
+            aria-label="Cerrar ficha"
+          ></button>
+        </div>
+
+        <div class="modal-body p-4 p-md-5 pt-0">
+          <div class="row g-4 vx-detail-grid">
+            <div class="col-md-4 col-lg-3">
+              <img
+                id="detailPoster"
+                class="vx-detail-poster w-100"
+                src="./assets/velox-logo.png"
+                alt="Portada"
+                width="300"
+                height="450"
+              />
+            </div>
+
+            <div class="col-md-8 col-lg-9 pt-md-4">
+              <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                <span id="detailType" class="vx-badge-muted">Película</span>
+                <span id="detailYear" class="vx-badge-muted">—</span>
+                <span id="detailRating" class="vx-badge-rating">
+                  <i class="bi bi-star-fill"></i> 0.0
+                </span>
+              </div>
+
+              <h3 id="detailTitle" class="vx-detail-title mb-2">Título</h3>
+              <div id="detailGenres" class="d-flex flex-wrap gap-2 mb-3"></div>
+              <p id="detailOverview" class="vx-detail-overview mb-4"></p>
+
+              <div class="d-flex flex-wrap gap-2 mb-4" id="detailActions">
+                <a
+                  id="detailTmdbLink"
+                  href="https://www.themoviedb.org/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn vx-btn-primary d-none"
+                >
+                  <i class="bi bi-box-arrow-up-right me-2"></i>Dónde ver oficialmente (TMDB / JustWatch)
+                </a>
+              </div>
+
+              <!-- Guía de temporadas y episodios para series -->
+              <div id="detailSeasonsWrap" class="vx-seasons-box p-3 p-md-4 d-none">
+                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+                  <h4 class="h6 fw-bold mb-0">Temporadas y episodios</h4>
+                  <select id="seasonSelect" class="form-select form-select-sm vx-select-sm w-auto" aria-label="Seleccionar temporada"></select>
+                </div>
+                <div id="episodesList" class="vx-episodes-list"></div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 
-  <script src="js/main.js" defer></script>
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+
+  <!-- Motor Rust WASM + Cliente seguro de catálogo -->
+  <script src="./js/wasm-engine.js"></script>
+  <script src="./js/app.js"></script>
 </body>
 </html>
